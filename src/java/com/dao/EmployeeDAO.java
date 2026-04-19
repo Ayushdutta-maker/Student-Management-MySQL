@@ -7,12 +7,12 @@ import com.db.DBConnection;
 
 public class EmployeeDAO {
 
-    // Get all employees from the database
+    // Get all users from the database
     public static List<Employee> getAllEmployees() {
         List<Employee> list = new ArrayList<>();
         try (Connection conn = DBConnection.getConnection();
              Statement stmt = conn.createStatement();
-             ResultSet rs = stmt.executeQuery("SELECT * FROM employees")) {
+             ResultSet rs = stmt.executeQuery("SELECT * FROM users")) {
 
             while (rs.next()) {
                 Employee e = new Employee();
@@ -23,17 +23,17 @@ public class EmployeeDAO {
                 list.add(e);
             }
         } catch (SQLException e) {
-            System.out.println("Error fetching employees: " + e.getMessage());
+            System.out.println("Error fetching users: " + e.getMessage());
             e.printStackTrace();
         }
         return list;
     }
 
-    // Get one employee by ID
+    // Get one user by ID
     public static Employee getEmployeeById(int id) {
         Employee e = null;
         try (Connection conn = DBConnection.getConnection();
-             PreparedStatement ps = conn.prepareStatement("SELECT * FROM employees WHERE id = ?")) {
+             PreparedStatement ps = conn.prepareStatement("SELECT * FROM users WHERE id = ?")) {
 
             ps.setInt(1, id);
             ResultSet rs = ps.executeQuery();
@@ -46,17 +46,18 @@ public class EmployeeDAO {
                 e.setDepartment(rs.getString("department"));
             }
         } catch (SQLException ex) {
-            System.out.println("Error fetching employee by ID: " + ex.getMessage());
+            System.out.println("Error fetching user by ID: " + ex.getMessage());
             ex.printStackTrace();
         }
         return e;
     }
 
-    // Add new employee
+    // Add new user
     public static int addEmployee(Employee emp) {
         int status = 0;
         try (Connection conn = DBConnection.getConnection();
-             PreparedStatement ps = conn.prepareStatement("INSERT INTO employees(name, email, department) VALUES (?, ?, ?)")) {
+             PreparedStatement ps = conn.prepareStatement(
+                     "INSERT INTO users(name, email, department) VALUES (?, ?, ?)")) {
 
             ps.setString(1, emp.getName());
             ps.setString(2, emp.getEmail());
@@ -64,17 +65,18 @@ public class EmployeeDAO {
 
             status = ps.executeUpdate();
         } catch (SQLException e) {
-            System.out.println("Error adding employee: " + e.getMessage());
+            System.out.println("Error adding user: " + e.getMessage());
             e.printStackTrace();
         }
         return status;
     }
 
-    // Update existing employee
+    // Update existing user
     public static int updateEmployee(Employee emp) {
         int status = 0;
         try (Connection conn = DBConnection.getConnection();
-             PreparedStatement ps = conn.prepareStatement("UPDATE employees SET name = ?, email = ?, department = ? WHERE id = ?")) {
+             PreparedStatement ps = conn.prepareStatement(
+                     "UPDATE users SET name = ?, email = ?, department = ? WHERE id = ?")) {
 
             ps.setString(1, emp.getName());
             ps.setString(2, emp.getEmail());
@@ -83,22 +85,22 @@ public class EmployeeDAO {
 
             status = ps.executeUpdate();
         } catch (SQLException e) {
-            System.out.println("Error updating employee: " + e.getMessage());
+            System.out.println("Error updating user: " + e.getMessage());
             e.printStackTrace();
         }
         return status;
     }
 
-    // Delete employee by ID
+    // Delete user by ID
     public static int deleteEmployee(int id) {
         int status = 0;
         try (Connection conn = DBConnection.getConnection();
-             PreparedStatement ps = conn.prepareStatement("DELETE FROM employees WHERE id = ?")) {
+             PreparedStatement ps = conn.prepareStatement("DELETE FROM users WHERE id = ?")) {
 
             ps.setInt(1, id);
             status = ps.executeUpdate();
         } catch (SQLException e) {
-            System.out.println("Error deleting employee: " + e.getMessage());
+            System.out.println("Error deleting user: " + e.getMessage());
             e.printStackTrace();
         }
         return status;

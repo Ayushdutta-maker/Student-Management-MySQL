@@ -24,14 +24,7 @@
         <welcome-file>index.jsp</welcome-file>
     </welcome-file-list>
     
-     <servlet>
-        <servlet-name>AddEmployeeServlet</servlet-name>
-        <servlet-class>com.example.AddEmployeeServlet</servlet-class>
-    </servlet>
-    <servlet-mapping>
-        <servlet-name>AddEmployeeServlet</servlet-name>
-        <url-pattern>/AddEmployeeServlet</url-pattern>
-    </servlet-mapping>
+     
 
     <servlet>
         <servlet-name>UpdateEmployeeServlet</servlet-name>

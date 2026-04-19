@@ -2,6 +2,18 @@
 <project-private xmlns="http://www.netbeans.org/ns/project-private/1">
     <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
     <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
-        <group/>
+        <group>
+            <file>file:/D:/Downloads/Employee-Management-System%20(1)/Employee-Management-System/src/java/com/db/DBConnection.java</file>
+            <file>file:/D:/Downloads/Employee-Management-System%20(1)/Employee-Management-System/src/java/com/example/LogServlet.java</file>
+            <file>file:/D:/Downloads/Employee-Management-System%20(1)/Employee-Management-System/src/java/com/example/Register.java</file>
+            <file>file:/D:/Downloads/Employee-Management-System%20(1)/Employee-Management-System/src/java/com/db/Employee.java</file>
+            <file>file:/D:/Downloads/Employee-Management-System%20(1)/Employee-Management-System/web/add.jsp</file>
+            <file>file:/D:/Downloads/Employee-Management-System%20(1)/Employee-Management-System/src/java/com/example/AddEmployeeServlet.java</file>
+            <file>file:/D:/Downloads/Employee-Management-System%20(1)/Employee-Management-System/src/java/com/dao/EmployeeDAO.java</file>
+            <file>file:/D:/Downloads/Employee-Management-System%20(1)/Employee-Management-System/web/WEB-INF/web.xml</file>
+            <file>file:/D:/Downloads/Employee-Management-System%20(1)/Employee-Management-System/web/index.jsp</file>
+            <file>file:/D:/Downloads/Employee-Management-System%20(1)/Employee-Management-System/src/java/com/example/UpdateEmployeeServlet.java</file>
+            <file>file:/D:/Downloads/Employee-Management-System%20(1)/Employee-Management-System/web/register.jsp</file>
+        </group>
     </open-files>
 </project-private>

@@ -16,7 +16,7 @@ public class LogServlet extends HttpServlet {
         try {
             Class.forName("com.mysql.cj.jdbc.Driver");
             Connection con = DriverManager.getConnection(
-                "jdbc:mysql://localhost:3306/user_db", "root", "Umesh@26");
+                "jdbc:mysql://localhost:3306/cruddb", "root", "Umesh@26");
 
             String sql = "SELECT * FROM users WHERE email = ? AND password = ?";
             PreparedStatement ps = con.prepareStatement(sql);

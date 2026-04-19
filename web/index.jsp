@@ -3,7 +3,7 @@
 <html>
 <head>
     <meta charset="UTF-8">
-    <title>Employee Management System</title>
+    <title>Student Management System</title>
     <style>
         body {
             margin: 0;
@@ -184,7 +184,7 @@
 
     <!-- Navbar -->
     <nav>
-        <div><strong>Employee Management System</strong></div>
+        <div><strong>Student Management System</strong></div>
         <div>
             <a href="index.jsp">Home</a>
             <a href="login.jsp">Login</a>
@@ -202,7 +202,7 @@
     <div class="hero-section">
         <div class="overlay"></div>
         <div class="hero-content">
-            <h1>Welcome to Employee Management</h1>
+            <h1>Welcome to Student Management</h1>
             <p>Simple. Bold. Efficient.</p>
             <a href="login.jsp" class="btn-primary">Get Started</a>
         </div>
@@ -210,7 +210,7 @@
 
     <!-- Footer -->
     <footer>
-        © 2025 Employee Management System
+        © 2025 Student Management System
     </footer>
 
     <!-- Dark Mode Script -->

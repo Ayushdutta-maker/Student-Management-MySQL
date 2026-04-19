@@ -16,7 +16,7 @@ public class Register extends HttpServlet {
         String email = request.getParameter("email");
         String password = request.getParameter("password");
 
-        String dbUrl = "jdbc:mysql://localhost:3306/user_db";
+        String dbUrl = "jdbc:mysql://localhost:3306/cruddb";
         String dbUser = "root";
         String dbPassword = "Umesh@26"; 
         String sql = "INSERT INTO users(name, email, password) VALUES(?, ?, ?);";
